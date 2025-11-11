@@ -1,0 +1,415 @@
+/* Partie Générale */
+body {
+  max-width: 1440px;
+
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  font-family: "Raleway", sans-serif;
+}
+.container {
+  margin: 0 2rem;
+}
+.mobile {
+  display: none;
+}
+.desktop {
+  display: block;
+}
+/* Partie Navigation */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+nav img {
+  margin-top: 1em;
+}
+nav ul {
+  display: flex;
+  gap: 3em;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  line-height: 3em;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #000000;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+nav ul li a:hover {
+  color: #4411ff;
+  cursor: pointer;
+}
+.active {
+  border-top: 2px solid #0065fc;
+}
+.active a {
+  color: #0065fc;
+}
+/* Partie Formulaire */
+header {
+  margin-top: 3em;
+}
+
+.titre {
+  margin-bottom: 0.2em;
+  font-size: 22px;
+  color: #000000;
+  font-weight: 700;
+}
+.sous-titre {
+  margin-top: 0;
+  font-size: 16px;
+  letter-spacing: 0px;
+  color: #000000;
+}
+.button-localisation {
+  border: 1px;
+  border-radius: 15px 0px 0px 15px;
+  color: Grey;
+  border-color: Grey;
+  background-color: gainsboro;
+  width: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.partie-recherche {
+  display: flex;
+  margin-top: 2%;
+}
+
+.ville {
+  font-family: "Raleway", sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+}
+.recherche {
+  border: 1px;
+  border-radius: 0px 15px 15px 0px;
+  padding: 15px 16px 15px 16px;
+  gap: 10px;
+  background-color: #0065fc;
+
+  font-family: "Raleway", sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: #ffffff;
+}
+.recherche:hover {
+  cursor: pointer;
+  background-color: #150861;
+}
+
+.filtres {
+  display: flex;
+  flex-direction: column;
+  margin-top: 1rem;
+}
+.filtres h3 {
+  font-size: 20px;
+  color: #000000;
+  font-weight: 700;
+}
+
+.filtres ul {
+  display: flex;
+  flex-direction: row;
+  gap: 1em;
+  justify-content: flex-start;
+  padding: 0;
+}
+.filtres ul li {
+  display: flex;
+  align-items: center;
+  font-family: "bold", sans-serif;
+  font-size: 0.9em;
+  font-weight: 700;
+  text-align: center;
+  border-radius: 25px;
+  padding: 4px 19px;
+  gap: 1em;
+  background-color: #ffffff;
+  border: 1px solid #d9d9d9;
+  height: 40px;
+}
+.filtres ul li:hover {
+  cursor: pointer;
+  background-color: #f2f2f2;
+}
+.icon {
+  width: 20px;
+  height: 16px;
+}
+.aide {
+  width: 4px;
+  height: 10px;
+  top: 7px;
+  left: 10px;
+  color: #c9548e;
+}
+.information {
+  font-family: "Raleway", sans-serif;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 2%;
+}
+/* Partie Hébergements */
+/* Hébergements-populaires */
+#hebergements {
+  display: flex;
+  flex: 1;
+  gap: 3em;
+}
+#hebergements-resultats {
+  flex: 2;
+  border-radius: 16px;
+  padding: 1em;
+  gap: 1em;
+  background-color: #f2f2f2;
+}
+.titre-hebergement {
+  font-size: 20px;
+  color: #000000;
+}
+.ligne-hebergement {
+  display: flex;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+  gap: 1rem;
+}
+.cadre-hebergement {
+  flex: 1;
+  width: 200px;
+  border-radius: 20px;
+  padding-bottom: 15px;
+  background-color: #ffff;
+}
+.cadre-hebergement:hover {
+  cursor: pointer;
+  transform: scale(1.1);
+  transition: 0.1s;
+}
+/* pourquoi pas cadre-image et ca marche*/
+.cadre-hebergement img {
+  border-radius: 20px 20px;
+}
+.description-hebergement {
+  padding: 0 1em;
+}
+.afficher-plus-hebergement:hover {
+  cursor: pointer;
+}
+#hebergements-populaires {
+  border-radius: 15px;
+  padding: 30px;
+  gap: 30px;
+  background-color: #f2f2f2;
+  flex: 1;
+}
+.colonne-populaire {
+  border-radius: 20px;
+  gap: 4px;
+  padding-bottom: 15px;
+}
+.cadre-populaire {
+  border-radius: 20px;
+  gap: 0.5em;
+  display: flex;
+  margin-bottom: 30px;
+  background-color: #ffff;
+  flex: auto;
+}
+/* pourquoi pas cadre-image et ca marche*/
+.cadre-populaire .cadre-image {
+  flex: 4;
+  width: 50%;
+  height: auto;
+  border-radius: 20px 0 0 20px;
+}
+.cadre-populaire .cadre-image img {
+  width: 100%;
+  height: 100%;
+  border-radius: 20px 0 0 20px;
+  object-fit: cover;
+}
+.cadre-populaire .description-hebergement {
+  flex: 5;
+}
+.cadre-populaire:hover {
+  cursor: pointer;
+  transform: scale(1.1);
+  transition: 0.1s;
+}
+.cadre-populaire img {
+  border-radius: 20px 20px;
+  border: 5px 0px 5px 5px;
+  background-color: #ffffff;
+}
+/* Partie Activités */
+.ligne-activite {
+  display: flex;
+  flex: auto;
+  width: 100%;
+  /* flex-wrap: wrap; */
+
+  justify-content: space-between;
+  gap: 2rem;
+}
+.cadre-activite {
+  border-radius: 20px;
+  box-shadow: 4px 4px 12px #a0a0a0;
+}
+.cadre-activite:hover {
+  cursor: pointer;
+  transform: scale(1.1);
+  transition: 0.1s;
+  box-shadow: 2px 2px 4px #a0a0a0;
+}
+.lieu-activite {
+  padding: 0 1em;
+}
+footer {
+  margin-top: 2rem;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  background-color: #f2f2f2;
+}
+footer div {
+  padding: 20px;
+  gap: 15px;
+}
+footer div h2 {
+  font-size: 20px;
+  font-weight: 700;
+}
+footer div h3 {
+  font-size: 16px;
+  font-weight: 400;
+}
+footer div h3:hover {
+  cursor: pointer;
+  text-decoration: underline;
+}
+@media screen and (max-width: 768px) {
+  /* Partie Générale */
+  .container {
+    margin: 0;
+    padding: 0;
+  }
+  .mobile {
+    display: block;
+  }
+  .desktop {
+    display: none;
+  }
+  /* Partie Navigation */
+  nav {
+    margin: 12px 0;
+    flex-direction: column;
+    justify-content: center;
+    gap: 2em;
+  }
+  nav ul {
+    width: 100%;
+    flex-direction: row;
+    align-items: center;
+    gap: 0;
+  }
+  nav ul li {
+    text-align: center;
+    flex: 1;
+    border-bottom: 2px solid #eeeeee;
+  }
+  nav ul li a {
+    text-decoration: none;
+    color: #000000;
+    font-size: 1.1em;
+    font-weight: 400;
+  }
+  .active {
+    border-top: none;
+    border-bottom: 2px solid #0065fc;
+  }
+  /* Partie Formulaire */
+  header {
+    margin: 0 1rem;
+  }
+  .partie-recherche {
+    justify-self: center;
+  }
+  .filtres {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .filtres ul {
+    width: 100%;
+    flex-wrap: wrap;
+    padding: 0;
+  }
+  .filtres li {
+    font-size: 1em;
+    height: 40px;
+  }
+  /* Partie Hébergements */
+  #hebergements {
+    flex-direction: column-reverse;
+  }
+  #hebergements-resultats {
+    flex-direction: column;
+  }
+  .cadre-hebergement {
+    width: 100%;
+    flex: auto;
+    margin: 0 auto;
+  }
+  .cadre-hebergement img {
+    width: 100%;
+  }
+  /* Partie Activités */
+  #activites {
+    width: 90%;
+    flex-direction: column;
+    margin: 0 auto;
+  }
+  .ligne-activite {
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+  }
+  .cadre-activite {
+    flex: auto;
+    width: 100%;
+    margin: 0 auto;
+    height: auto;
+    border-radius: 20px;
+  }
+  .cadre-activite .cadre-image {
+    border-radius: 20px 20px 0 0;
+    height: 26vh;
+  }
+  .cadre-activite .lieu-activite {
+    border-radius: 0 0 20px 20px;
+    height: 4vh;
+  }
+  .cadre-activite .cadre-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .lieu-activite {
+    /* padding: 0 1em; */
+  }
+
+  footer {
+    flex-direction: column;
+  }
+}
